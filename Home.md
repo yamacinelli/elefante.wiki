@@ -1,1 +1,1 @@
-Welcome to the TOKI wiki!
+Welcome to the Elefante wiki!
