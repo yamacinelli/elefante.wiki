@@ -21,7 +21,10 @@ O REP-P deve apresentar os seguintes requisitos:
       No caso de registro off-line, as marcações devem ser enviadas posteriormente no primeiro momento em que o coletor entrar em modo on-line (conectado ao REP-P), garantidas as normas de segurança da informação contidas nesta Portaria.
    </li>
    <li>
-      Acesso a meio de armazenamento com redundância, alta disponibilidade e confiabilidade, denominado Armazenamento de Registro de Ponto - ARP. As seguintes operações devem ser gravadas na ARP:
+      Acesso a meio de armazenamento com redundância, alta disponibilidade e confiabilidade, denominado Armazenamento de Registro de Ponto - ARP.
+      <br>
+      As seguintes operações devem ser gravadas na ARP:
+      <br>
       <ol>
          <li>
             inclusão ou alteração das informações do empregador, armazenando os dados de data, hora e responsável pela inclusão ou alteração; tipo de identificador do empregador (CNPJ ou CPF); identificação do empregador; CEI/CAEPF/CNO, caso exista; razão social ou nome; e local da prestação do serviço ou endereço do estabelecimento ao qual o empregado esteja vinculado, quando exercer atividade externa ou em instalações de terceiros;
